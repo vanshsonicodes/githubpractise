@@ -1,0 +1,45 @@
+:root {
+  --var-black: black;
+  --var-green: green;
+  --var-blue: blue;
+  --var-pink: pink;
+  --var-red:red;
+  --var-yellow:yellow;
+  --var-margin: 10px;
+  --var-padding: 10px;
+  --var-font: 20px;
+}
+#body {
+  background-color: aqua;
+}
+span {
+  font-size: var(--var-font);
+  color:var(--var-green);
+}
+
+nav a {
+  text-decoration: none;
+  margin: var(--var-margin);
+  color: var(--var-red);
+}
+h1{
+color:var(--var-blue);
+}
+h2{
+    color:var(--var-green)
+}
+h3{
+    color:var(--var-yellow);
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  width: 300px;
+}
+.dlist{
+    display: none;
+}
+.list:hover .dlist{
+    display:block;
+}
